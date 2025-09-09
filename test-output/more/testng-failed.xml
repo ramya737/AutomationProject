@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [more]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="com.AutomationProject.testcases.MoreOptionInEveningDressesValidation">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="Dresses"/>
+          <include name="Dresses1"/>
+        </methods>
+      </class> <!-- com.AutomationProject.testcases.MoreOptionInEveningDressesValidation -->
+      <class name="com.AutomationProject.testcases.ProductWithPinkColour">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="Search"/>
+        </methods>
+      </class> <!-- com.AutomationProject.testcases.ProductWithPinkColour -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [more] -->
